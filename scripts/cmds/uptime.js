@@ -33,7 +33,7 @@ module.exports = {
 ⏳ Total Time Running:
 💫 ${uptimeString}
 
-👑 Bot by: Aminulsardar
+👑 Bot by: 𝙰𝚔𝚊𝚜𝚑
 `;
 
     return api.sendMessage(message, event.threadID);
